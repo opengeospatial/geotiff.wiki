@@ -15,5 +15,5 @@ The current standard is inconsistent with community practice with regard to Axis
 
 __We decided to address this issue (and others in the git repository) in revisions that are expected to happen after the current version of the standard is in the OGC process.__ 
 
-##Incompatible Tag Combinations
+## Incompatible Tag Combinations
 Even recently added an issue to the git repository about incompatible tag combinations and priorities (https://github.com/opengeospatial/geotiff/issues/13). I suggest that we use that issue to collect examples (one is already there).
