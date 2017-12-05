@@ -1,4 +1,4 @@
-The SWG met during the OGC meeting in Palmerston North on 20171206
+The SWG met during the OGC meeting in Palmerston North on 20171206 and discussed several topics.
 
 ## Terminology
 The primary source of the terminology in this standard is the ISO Terminology Spreadsheet published 20171019. __Reese Plews has volunteered to check the terminology against this source and to add the correct sources into this document.__ 
