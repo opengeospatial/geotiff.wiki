@@ -15,5 +15,11 @@ The current standard is inconsistent with community practice with regard to Axis
 
 __We decided to address this issue (and others in the git repository) in revisions that are expected to happen after the current version of the standard is in the OGC process.__ 
 
+## Georeference mechanism rules (for tags ModelTiepointTag + ModelPixelScaleTag + ModelTransformation)
+cf. https://github.com/opengeospatial/geotiff/issues/10
+A requirement class should be added to express the rules on combination or these tags (and Cardinality of TiePPoints), including tags that can't be used together (e.g. ModelPixelScaleTag + ModelTransformation).
+Even and Emmanuel have agreed to elaborate a proposal for this additional requirement class
+Note: this is also (at least in part) related to the topic below.
+
 ## Incompatible Tag Combinations
 Even recently added an issue to the git repository about incompatible tag combinations and priorities (https://github.com/opengeospatial/geotiff/issues/13). I suggest that we use that issue to collect examples (one is already there).
